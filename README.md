@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Gomathi Ambigaa M M
+# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Gomathi Ambigaa M M
 
 Building clean web experiences through code and design.
 
